@@ -20,7 +20,12 @@ body {
         background-color: rgba(65, 65, 65, 0.76);
        }
 
-       
+       body.index {
+              width: 80%;
+              max-width: 1280px;
+              margin: 0 auto;
+              text-align: center;
+       }
 
 
 .copyright {
